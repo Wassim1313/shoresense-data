@@ -1,0 +1,134 @@
+{
+ "id": "fort-lauderdale-fl",
+ "generated_utc": "2026-12-12T15:49Z",
+ "ok": true,
+ "grid": {
+  "crs": "EPSG:3857",
+  "rect_3857": [
+   -8918528.683066444,
+   3012379.2313866047,
+   -8915632.978451533,
+   3015274.936001515
+  ],
+  "scale_m": 10
+ },
+ "bbox": [
+  -80.11651,
+  26.10732,
+  -80.09049,
+  26.13068
+ ],
+ "scenes": [
+  {
+   "id": "20261210T160509_20261210T160511_T17RNJ",
+   "t": "2026-12-10",
+   "clear": 0.5442951639846553
+  },
+  {
+   "id": "20261210T160509_20261210T160511_T17RNK",
+   "t": "2026-12-10",
+   "clear": 0.02929226791575379
+  },
+  {
+   "id": "20261207T160511_20261207T160512_T17RNJ",
+   "t": "2026-12-07",
+   "clear": 0.992109261544402
+  },
+  {
+   "id": "20261207T160511_20261207T160512_T17RNK",
+   "t": "2026-12-07",
+   "clear": 0.0979626784859856
+  },
+  {
+   "id": "20261205T160511_20261205T160508_T17RNJ",
+   "t": "2026-12-05",
+   "clear": 0.7912207140278856
+  },
+  {
+   "id": "20261205T160511_20261205T160508_T17RNK",
+   "t": "2026-12-05",
+   "clear": 0.10010325115213181
+  },
+  {
+   "id": "20261115T160511_20261115T160507_T17RNJ",
+   "t": "2026-11-15",
+   "clear": 0.8907489486010727
+  },
+  {
+   "id": "20261115T160511_20261115T160507_T17RNK",
+   "t": "2026-11-15",
+   "clear": 0.09742753531944905
+  },
+  {
+   "id": "20261110T160509_20261110T160509_T17RNJ",
+   "t": "2026-11-10",
+   "clear": 0.9670267865387359
+  },
+  {
+   "id": "20261110T160509_20261110T160509_T17RNK",
+   "t": "2026-11-10",
+   "clear": 0.10210741477582753
+  }
+ ],
+ "scene": {
+  "date": "2026-12-07",
+  "clear_frac": 0.99,
+  "id": "20261207T160511_20261207T160512_T17RNJ"
+ },
+ "water": {
+  "water_px": 46576,
+  "turbidity_spm": 0.2,
+  "turbidity_class": "clear",
+  "turbidity_p90": 1.4,
+  "ndti": -0.94,
+  "algae_ndci": -0.116,
+  "algae_class": "none"
+ },
+ "cudem": null,
+ "osm": {
+  "structures": 49,
+  "kinds": [
+   "pier"
+  ],
+  "beach_surface": "sand"
+ },
+ "persist_dates": [
+  "2026-10-21",
+  "2026-10-31",
+  "2026-11-05",
+  "2026-11-10",
+  "2026-11-15",
+  "2026-12-05",
+  "2026-12-07"
+ ],
+ "bed": {
+  "calibration": "approximate",
+  "m1": 60.0,
+  "m0": -52.0,
+  "cal_points": 0,
+  "cal_rmse_m": null,
+  "water_px": 47409,
+  "rip_channels": 4,
+  "sandbars": 17,
+  "band_segments": 59,
+  "band_rip": 3,
+  "band_bar": 2,
+  "composite_scenes_median": 10,
+  "persist_dates": 7,
+  "persist_min": 3,
+  "validation": {
+   "split_half_iou": 0.068,
+   "split_half_iou_shifted": 0.047,
+   "dates_used": 7,
+   "chan_px_composite": 2332,
+   "chan_px_persistent": 406,
+   "bar_px_composite": 2603,
+   "bar_px_persistent": 658,
+   "structure_px_masked": 628
+  },
+  "osm_ok": true
+ },
+ "sources": [
+  "Copernicus Sentinel-2 L2A via Google Earth Engine"
+ ]
+}

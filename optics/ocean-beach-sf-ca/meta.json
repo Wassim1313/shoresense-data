@@ -1,0 +1,132 @@
+{
+ "id": "ocean-beach-sf-ca",
+ "generated_utc": "2026-12-12T15:45Z",
+ "ok": true,
+ "grid": {
+  "crs": "EPSG:3857",
+  "rect_3857": [
+   -13639729.132287338,
+   4543932.763630916,
+   -13636440.418825313,
+   4547221.477092941
+  ],
+  "scale_m": 10
+ },
+ "bbox": [
+  -122.52777,
+  37.74832,
+  -122.49823,
+  37.77168
+ ],
+ "scenes": [
+  {
+   "id": "20261209T185801_20261209T190035_T10SEG",
+   "t": "2026-12-09",
+   "clear": 0.8720667747190846
+  },
+  {
+   "id": "20261204T185749_20261204T185750_T10SEG",
+   "t": "2026-12-04",
+   "clear": 0.9010964388770928
+  },
+  {
+   "id": "20261201T185821_20261201T185816_T10SEG",
+   "t": "2026-12-01",
+   "clear": 0.916851989127749
+  },
+  {
+   "id": "20261114T185639_20261114T190152_T10SEG",
+   "t": "2026-11-14",
+   "clear": 0.7466087036641503
+  },
+  {
+   "id": "20261111T185821_20261111T185817_T10SEG",
+   "t": "2026-11-11",
+   "clear": 0.9386614064404266
+  },
+  {
+   "id": "20261104T185549_20261104T190124_T10SEG",
+   "t": "2026-11-04",
+   "clear": 0.9255799441310365
+  },
+  {
+   "id": "20261030T185521_20261030T190033_T10SEG",
+   "t": "2026-10-30",
+   "clear": 0.994871698223836
+  },
+  {
+   "id": "20261015T185349_20261015T190157_T10SEG",
+   "t": "2026-10-15",
+   "clear": 0.9913348661699607
+  }
+ ],
+ "scene": {
+  "date": "2026-12-09",
+  "clear_frac": 0.87,
+  "id": "20261209T185801_20261209T190035_T10SEG"
+ },
+ "water": {
+  "water_px": 46318,
+  "turbidity_spm": 9.0,
+  "turbidity_class": "slightly murky",
+  "turbidity_p90": 25.9,
+  "ndti": -0.359,
+  "algae_ndci": -0.226,
+  "algae_class": "none"
+ },
+ "cudem": {
+  "res": "1/9 arc-second",
+  "year": 2022,
+  "coverage": 0.89
+ },
+ "osm": {
+  "structures": 0,
+  "kinds": [],
+  "beach_surface": null
+ },
+ "persist_dates": [
+  "2026-10-15",
+  "2026-10-30",
+  "2026-11-04",
+  "2026-11-11",
+  "2026-11-14",
+  "2026-12-01",
+  "2026-12-04",
+  "2026-12-09"
+ ],
+ "bed": {
+  "calibration": "cudem",
+  "m1": -0.753,
+  "m0": 6.699,
+  "cal_points": 24835,
+  "cal_rmse_m": 3.05,
+  "water_px": 54852,
+  "rip_channels": 0,
+  "sandbars": 0,
+  "band_segments": 67,
+  "band_rip": 0,
+  "band_bar": 0,
+  "composite_scenes_median": 8,
+  "persist_dates": 8,
+  "persist_min": 3,
+  "validation": {
+   "split_half_iou": null,
+   "split_half_iou_shifted": null,
+   "cudem_corr": 0.017,
+   "cudem_px": 11077,
+   "cudem_deeper_at_channels": null,
+   "cudem_deeper_baseline": 0.5,
+   "dates_used": 8,
+   "chan_px_composite": 0,
+   "chan_px_persistent": 0,
+   "bar_px_composite": 0,
+   "bar_px_persistent": 0,
+   "structure_px_masked": 0
+  },
+  "osm_ok": true
+ },
+ "sources": [
+  "Copernicus Sentinel-2 L2A via Google Earth Engine",
+  "NOAA NCEI CUDEM"
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "santa-cruz-main-beach-ca",
+ "generated_utc": "2026-12-12T15:48Z",
+ "ok": true,
+ "grid": {
+  "crs": "EPSG:3857",
+  "rect_3857": [
+   -13584664.261639515,
+   4432254.084760555,
+   -13581410.313078592,
+   4435508.033321478
+  ],
+  "scale_m": 10
+ },
+ "bbox": [
+  -122.03312,
+  36.95082,
+  -122.00388,
+  36.97418
+ ],
+ "scenes": [
+  {
+   "id": "20261209T185801_20261209T190035_T10SEF",
+   "t": "2026-12-09",
+   "clear": 0.9918889154093857
+  },
+  {
+   "id": "20261209T185801_20261209T190035_T10SEG",
+   "t": "2026-12-09",
+   "clear": 0.8691297229166413
+  },
+  {
+   "id": "20261204T185749_20261204T185750_T10SEF",
+   "t": "2026-12-04",
+   "clear": 0
+  },
+  {
+   "id": "20261204T185749_20261204T185750_T10SEG",
+   "t": "2026-12-04",
+   "clear": 0
+  },
+  {
+   "id": "20261201T185821_20261201T185816_T10SEF",
+   "t": "2026-12-01",
+   "clear": 0.08441683521140338
+  },
+  {
+   "id": "20261201T185821_20261201T185816_T10SEG",
+   "t": "2026-12-01",
+   "clear": 0.3423928746404035
+  },
+  {
+   "id": "20261119T185701_20261119T190034_T10SEF",
+   "t": "2026-11-19",
+   "clear": 0
+  },
+  {
+   "id": "20261114T185639_20261114T190152_T10SEF",
+   "t": "2026-11-14",
+   "clear": 0.9665862676867288
+  },
+  {
+   "id": "20261114T185639_20261114T190152_T10SEG",
+   "t": "2026-11-14",
+   "clear": 0.8476292769535495
+  },
+  {
+   "id": "20261111T185821_20261111T185817_T10SEF",
+   "t": "2026-11-11",
+   "clear": 0.9961182367498713
+  }
+ ],
+ "scene": {
+  "date": "2026-12-09",
+  "clear_frac": 0.99,
+  "id": "20261209T185801_20261209T190035_T10SEF"
+ },
+ "water": {
+  "water_px": 39608,
+  "turbidity_spm": 2.0,
+  "turbidity_class": "clear",
+  "turbidity_p90": 5.0,
+  "ndti": -0.603,
+  "algae_ndci": -0.269,
+  "algae_class": "none"
+ },
+ "cudem": {
+  "res": "1/9 arc-second",
+  "year": 2023,
+  "coverage": 1.0
+ },
+ "osm": {
+  "structures": 1,
+  "kinds": [
+   "pier"
+  ],
+  "beach_surface": null
+ },
+ "persist_dates": [
+  "2026-10-15",
+  "2026-11-04",
+  "2026-11-11",
+  "2026-11-14",
+  "2026-12-09"
+ ],
+ "bed": {
+  "calibration": "cudem",
+  "m1": 41.828,
+  "m0": -35.244,
+  "cal_points": 24479,
+  "cal_rmse_m": 2.18,
+  "water_px": 39701,
+  "rip_channels": 16,
+  "sandbars": 18,
+  "band_segments": 65,
+  "band_rip": 1,
+  "band_bar": 4,
+  "composite_scenes_median": 18,
+  "persist_dates": 5,
+  "persist_min": 3,
+  "validation": {
+   "split_half_iou": 0.259,
+   "split_half_iou_shifted": 0.077,
+   "cudem_corr": 0.461,
+   "cudem_px": 17346,
+   "cudem_deeper_at_channels": 0.892,
+   "cudem_deeper_baseline": 0.503,
+   "dates_used": 5,
+   "chan_px_composite": 4855,
+   "chan_px_persistent": 1805,
+   "bar_px_composite": 4757,
+   "bar_px_persistent": 1421,
+   "structure_px_masked": 55
+  },
+  "osm_ok": true
+ },
+ "sources": [
+  "Copernicus Sentinel-2 L2A via Google Earth Engine",
+  "NOAA NCEI CUDEM"
+ ]
+}

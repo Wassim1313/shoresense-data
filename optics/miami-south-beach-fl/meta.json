@@ -1,0 +1,134 @@
+{
+ "id": "miami-south-beach-fl",
+ "generated_utc": "2026-12-12T15:37Z",
+ "ok": true,
+ "grid": {
+  "crs": "EPSG:3857",
+  "rect_3857": [
+   -8921474.518398693,
+   2970736.1212950903,
+   -8918587.07613133,
+   2973623.5635624523
+  ],
+  "scale_m": 10
+ },
+ "bbox": [
+  -80.14297,
+  25.77092,
+  -80.11703,
+  25.79428
+ ],
+ "scenes": [
+  {
+   "id": "20261210T160509_20261210T160511_T17RNJ",
+   "t": "2026-12-10",
+   "clear": 0.2537933321301003
+  },
+  {
+   "id": "20261207T160511_20261207T160512_T17RNJ",
+   "t": "2026-12-07",
+   "clear": 0.7393902126784387
+  },
+  {
+   "id": "20261205T160511_20261205T160508_T17RNJ",
+   "t": "2026-12-05",
+   "clear": 0.9941132522130394
+  },
+  {
+   "id": "20261115T160511_20261115T160507_T17RNJ",
+   "t": "2026-11-15",
+   "clear": 0.552558898957804
+  },
+  {
+   "id": "20261110T160509_20261110T160509_T17RNJ",
+   "t": "2026-11-10",
+   "clear": 0.9922790213517904
+  },
+  {
+   "id": "20261105T160501_20261105T160504_T17RNJ",
+   "t": "2026-11-05",
+   "clear": 0.6509483854990822
+  },
+  {
+   "id": "20261031T160509_20261031T160510_T17RNJ",
+   "t": "2026-10-31",
+   "clear": 0.022289892422569856
+  },
+  {
+   "id": "20261028T160521_20261028T160515_T17RNJ",
+   "t": "2026-10-28",
+   "clear": 0.7298538911297938
+  },
+  {
+   "id": "20261021T160509_20261021T160509_T17RNJ",
+   "t": "2026-10-21",
+   "clear": 0.9812694388596709
+  },
+  {
+   "id": "20261016T160511_20261016T160510_T17RNJ",
+   "t": "2026-10-16",
+   "clear": 0.9713679500686263
+  }
+ ],
+ "scene": {
+  "date": "2026-12-05",
+  "clear_frac": 0.99,
+  "id": "20261205T160511_20261205T160508_T17RNJ"
+ },
+ "water": {
+  "water_px": 35769,
+  "turbidity_spm": 2.1,
+  "turbidity_class": "clear",
+  "turbidity_p90": 14.2,
+  "ndti": -0.688,
+  "algae_ndci": -0.248,
+  "algae_class": "none"
+ },
+ "cudem": null,
+ "osm": {
+  "structures": 21,
+  "kinds": [
+   "pier"
+  ],
+  "beach_surface": "sand"
+ },
+ "persist_dates": [
+  "2026-10-16",
+  "2026-10-21",
+  "2026-10-28",
+  "2026-11-05",
+  "2026-11-10",
+  "2026-12-05",
+  "2026-12-07"
+ ],
+ "bed": {
+  "calibration": "approximate",
+  "m1": 60.0,
+  "m0": -52.0,
+  "cal_points": 0,
+  "cal_rmse_m": null,
+  "water_px": 35608,
+  "rip_channels": 5,
+  "sandbars": 5,
+  "band_segments": 58,
+  "band_rip": 3,
+  "band_bar": 0,
+  "composite_scenes_median": 10,
+  "persist_dates": 7,
+  "persist_min": 3,
+  "validation": {
+   "split_half_iou": 0.143,
+   "split_half_iou_shifted": 0.19,
+   "dates_used": 7,
+   "chan_px_composite": 1940,
+   "chan_px_persistent": 494,
+   "bar_px_composite": 2738,
+   "bar_px_persistent": 204,
+   "structure_px_masked": 572
+  },
+  "osm_ok": true
+ },
+ "sources": [
+  "Copernicus Sentinel-2 L2A via Google Earth Engine"
+ ]
+}

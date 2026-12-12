@@ -1,0 +1,12 @@
+{
+ "schema": 1,
+ "generated_utc": "2026-12-12T16:11Z",
+ "published_utc": "2026-12-12T16:13Z",
+ "beaches": 51,
+ "with_satellite": 51,
+ "latest_satellite": "2026-12-11",
+ "bytes": 120149476,
+ "min_app": "0.1",
+ "runner": "pc",
+ "note": "ShoreSense daily products: summary.json (list/map), beach/<id>.json (page), optics/<id>/ (satellite), scene3d/<id>.glb"
+}
