@@ -1,0 +1,133 @@
+{
+ "id": "edgewater-beach-oh",
+ "generated_utc": "2026-12-24T09:47Z",
+ "ok": true,
+ "grid": {
+  "crs": "EPSG:3857",
+  "rect_3857": [
+   -9100545.35487884,
+   5083003.370373865,
+   -9097074.44407918,
+   5086474.281173524
+  ],
+  "scale_m": 10
+ },
+ "bbox": [
+  -81.75159,
+  41.47732,
+  -81.72041,
+  41.50068
+ ],
+ "scenes": [
+  {
+   "id": "20261221T161701_20261221T161704_T17TMF",
+   "t": "2026-12-21",
+   "clear": 1
+  },
+  {
+   "id": "20261221T161701_20261221T161704_T17TMG",
+   "t": "2026-12-21",
+   "clear": 1
+  },
+  {
+   "id": "20261216T161659_20261216T161701_T17TMF",
+   "t": "2026-12-16",
+   "clear": 0.21058620985404902
+  },
+  {
+   "id": "20261216T161659_20261216T161701_T17TMG",
+   "t": "2026-12-16",
+   "clear": 0.08223212847541093
+  },
+  {
+   "id": "20261209T162659_20261209T162911_T17TMF",
+   "t": "2026-12-09",
+   "clear": 1
+  },
+  {
+   "id": "20261209T162659_20261209T162911_T17TMG",
+   "t": "2026-12-09",
+   "clear": 1
+  },
+  {
+   "id": "20261124T162611_20261124T162637_T17TMF",
+   "t": "2026-11-24",
+   "clear": 0.05540156933459128
+  },
+  {
+   "id": "20261124T162611_20261124T162637_T17TMG",
+   "t": "2026-11-24",
+   "clear": 0.043565665419203974
+  },
+  {
+   "id": "20261123T161651_20261123T161653_T17TMF",
+   "t": "2026-11-23",
+   "clear": 0.18915690626457793
+  },
+  {
+   "id": "20261123T161651_20261123T161653_T17TMG",
+   "t": "2026-11-23",
+   "clear": 0.167932607727017
+  }
+ ],
+ "scene": {
+  "date": "2026-12-21",
+  "clear_frac": 1,
+  "id": "20261221T161701_20261221T161704_T17TMF"
+ },
+ "water": {
+  "water_px": 47317,
+  "turbidity_spm": 27.7,
+  "turbidity_class": "murky",
+  "turbidity_p90": 40.5,
+  "ndti": -0.118,
+  "algae_ndci": -0.146,
+  "algae_class": "none"
+ },
+ "cudem": null,
+ "osm": {
+  "structures": 31,
+  "kinds": [
+   "breakwater",
+   "pier"
+  ],
+  "beach_surface": "sand"
+ },
+ "persist_dates": [
+  "2026-11-01",
+  "2026-11-19",
+  "2026-11-21",
+  "2026-12-09",
+  "2026-12-21"
+ ],
+ "bed": {
+  "calibration": "approximate",
+  "m1": 55.0,
+  "m0": -48.0,
+  "cal_points": 0,
+  "cal_rmse_m": null,
+  "water_px": 46999,
+  "rip_channels": 11,
+  "sandbars": 11,
+  "band_segments": 77,
+  "band_rip": 0,
+  "band_bar": 3,
+  "composite_scenes_median": 16,
+  "persist_dates": 5,
+  "persist_min": 3,
+  "validation": {
+   "split_half_iou": 0.017,
+   "split_half_iou_shifted": 0.002,
+   "dates_used": 5,
+   "chan_px_composite": 5968,
+   "chan_px_persistent": 284,
+   "bar_px_composite": 5505,
+   "bar_px_persistent": 1107,
+   "structure_px_masked": 4778
+  },
+  "osm_ok": true
+ },
+ "sources": [
+  "Copernicus Sentinel-2 L2A via Google Earth Engine"
+ ]
+}

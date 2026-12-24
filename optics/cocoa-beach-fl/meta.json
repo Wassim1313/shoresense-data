@@ -1,0 +1,133 @@
+{
+ "id": "cocoa-beach-fl",
+ "generated_utc": "2026-12-24T09:28Z",
+ "ok": true,
+ "grid": {
+  "crs": "EPSG:3857",
+  "rect_3857": [
+   -8974606.943841575,
+   3287901.952692882,
+   -8971653.44490523,
+   3290855.451629226
+  ],
+  "scale_m": 10
+ },
+ "bbox": [
+  -80.62027,
+  28.30832,
+  -80.59373,
+  28.33168
+ ],
+ "scenes": [
+  {
+   "id": "20261223T160659_20261223T161058_T17RNM",
+   "t": "2026-12-23",
+   "clear": 0.9707035019847096
+  },
+  {
+   "id": "20261220T160651_20261220T161049_T17RNM",
+   "t": "2026-12-20",
+   "clear": 0.9624478646537036
+  },
+  {
+   "id": "20261213T160659_20261213T161028_T17RNM",
+   "t": "2026-12-13",
+   "clear": 0
+  },
+  {
+   "id": "20261207T160511_20261207T160512_T17RNM",
+   "t": "2026-12-07",
+   "clear": 1
+  },
+  {
+   "id": "20261205T160511_20261205T160508_T17RNM",
+   "t": "2026-12-05",
+   "clear": 0.7478243720680416
+  },
+  {
+   "id": "20261203T160639_20261203T161411_T17RNM",
+   "t": "2026-12-03",
+   "clear": 0.9893022885004322
+  },
+  {
+   "id": "20261115T160511_20261115T160507_T17RNM",
+   "t": "2026-11-15",
+   "clear": 1
+  },
+  {
+   "id": "20261113T160519_20261113T160933_T17RNM",
+   "t": "2026-11-13",
+   "clear": 0
+  },
+  {
+   "id": "20261110T160651_20261110T160653_T17RNM",
+   "t": "2026-11-10",
+   "clear": 0
+  },
+  {
+   "id": "20261110T160509_20261110T160509_T17RNM",
+   "t": "2026-11-10",
+   "clear": 0.9866357281325265
+  }
+ ],
+ "scene": {
+  "date": "2026-12-23",
+  "clear_frac": 0.97,
+  "id": "20261223T160659_20261223T161058_T17RNM"
+ },
+ "water": {
+  "water_px": 42785,
+  "turbidity_spm": 9.5,
+  "turbidity_class": "slightly murky",
+  "turbidity_p90": 23.4,
+  "ndti": -0.391,
+  "algae_ndci": -0.094,
+  "algae_class": "none"
+ },
+ "cudem": null,
+ "osm": {
+  "structures": 0,
+  "kinds": [],
+  "beach_surface": null
+ },
+ "persist_dates": [
+  "2026-11-08",
+  "2026-11-10",
+  "2026-11-15",
+  "2026-12-03",
+  "2026-12-05",
+  "2026-12-07",
+  "2026-12-20",
+  "2026-12-23"
+ ],
+ "bed": {
+  "calibration": "approximate",
+  "m1": 60.0,
+  "m0": -52.0,
+  "cal_points": 0,
+  "cal_rmse_m": null,
+  "water_px": 44429,
+  "rip_channels": 0,
+  "sandbars": 2,
+  "band_segments": 60,
+  "band_rip": 0,
+  "band_bar": 0,
+  "composite_scenes_median": 15,
+  "persist_dates": 8,
+  "persist_min": 3,
+  "validation": {
+   "split_half_iou": 0.0,
+   "split_half_iou_shifted": 0.0,
+   "dates_used": 8,
+   "chan_px_composite": 1356,
+   "chan_px_persistent": 8,
+   "bar_px_composite": 1723,
+   "bar_px_persistent": 50,
+   "structure_px_masked": 0
+  },
+  "osm_ok": true
+ },
+ "sources": [
+  "Copernicus Sentinel-2 L2A via Google Earth Engine"
+ ]
+}

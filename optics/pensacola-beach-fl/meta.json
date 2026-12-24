@@ -1,0 +1,132 @@
+{
+ "id": "pensacola-beach-fl",
+ "generated_utc": "2026-12-24T09:28Z",
+ "ok": true,
+ "grid": {
+  "crs": "EPSG:3857",
+  "rect_3857": [
+   -9701997.845114438,
+   3544146.1787598613,
+   -9698985.649318868,
+   3547158.374555431
+  ],
+  "scale_m": 10
+ },
+ "bbox": [
+  -87.15453,
+  30.31532,
+  -87.12747,
+  30.33868
+ ],
+ "scenes": [
+  {
+   "id": "20261222T163709_20261222T163712_T16RDU",
+   "t": "2026-12-22",
+   "clear": 0
+  },
+  {
+   "id": "20261219T163651_20261219T163647_T16RDU",
+   "t": "2026-12-19",
+   "clear": 0
+  },
+  {
+   "id": "20261219T162709_20261219T163034_T16RDU",
+   "t": "2026-12-19",
+   "clear": 0.9887824209003417
+  },
+  {
+   "id": "20261217T163711_20261217T163710_T16RDU",
+   "t": "2026-12-17",
+   "clear": 0
+  },
+  {
+   "id": "20261207T163701_20261207T163655_T16RDU",
+   "t": "2026-12-07",
+   "clear": 0
+  },
+  {
+   "id": "20261206T162651_20261206T162651_T16RDU",
+   "t": "2026-12-06",
+   "clear": 0.8456964334388692
+  },
+  {
+   "id": "20261127T163631_20261127T163629_T16RDU",
+   "t": "2026-11-27",
+   "clear": 0
+  },
+  {
+   "id": "20261114T162531_20261114T162556_T16RDU",
+   "t": "2026-11-14",
+   "clear": 0.9898412764975992
+  },
+  {
+   "id": "20261112T163529_20261112T164223_T16RDU",
+   "t": "2026-11-12",
+   "clear": 0
+  },
+  {
+   "id": "20261109T162509_20261109T162826_T16RDU",
+   "t": "2026-11-09",
+   "clear": 0.9703562367643049
+  }
+ ],
+ "scene": {
+  "date": "2026-12-19",
+  "clear_frac": 0.99,
+  "id": "20261219T162709_20261219T163034_T16RDU"
+ },
+ "water": {
+  "water_px": 73546,
+  "turbidity_spm": 2.2,
+  "turbidity_class": "clear",
+  "turbidity_p90": 9.4,
+  "ndti": -0.469,
+  "algae_ndci": -0.154,
+  "algae_class": "none"
+ },
+ "cudem": null,
+ "osm": {
+  "structures": 17,
+  "kinds": [
+   "pier"
+  ],
+  "beach_surface": null
+ },
+ "persist_dates": [
+  "2026-10-27",
+  "2026-11-09",
+  "2026-11-14",
+  "2026-12-06",
+  "2026-12-19"
+ ],
+ "bed": {
+  "calibration": "approximate",
+  "m1": 55.0,
+  "m0": -48.0,
+  "cal_points": 0,
+  "cal_rmse_m": null,
+  "water_px": 73681,
+  "rip_channels": 3,
+  "sandbars": 0,
+  "band_segments": 35,
+  "band_rip": 3,
+  "band_bar": 0,
+  "composite_scenes_median": 6,
+  "persist_dates": 5,
+  "persist_min": 3,
+  "validation": {
+   "split_half_iou": 0.97,
+   "split_half_iou_shifted": 0.0,
+   "dates_used": 5,
+   "chan_px_composite": 171,
+   "chan_px_persistent": 158,
+   "bar_px_composite": 288,
+   "bar_px_persistent": 10,
+   "structure_px_masked": 1866
+  },
+  "osm_ok": true
+ },
+ "sources": [
+  "Copernicus Sentinel-2 L2A via Google Earth Engine"
+ ]
+}

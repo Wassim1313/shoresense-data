@@ -1,0 +1,110 @@
+{
+ "id": "long-beach-wa",
+ "generated_utc": "2026-12-24T09:39Z",
+ "ok": true,
+ "grid": {
+  "crs": "EPSG:3857",
+  "rect_3857": [
+   -13812680.41353808,
+   5835086.827494002,
+   -13808913.517506097,
+   5838853.723525983
+  ],
+  "scale_m": 10
+ },
+ "bbox": [
+  -124.08142,
+  46.34052,
+  -124.04758,
+  46.36388
+ ],
+ "scenes": [
+  {
+   "id": "20261215T191821_20261215T192057_T10TDS",
+   "t": "2026-12-15",
+   "clear": 0.4701695226872923
+  },
+  {
+   "id": "20261120T191709_20261120T192059_T10TDS",
+   "t": "2026-11-20",
+   "clear": 0.9312089721250716
+  },
+  {
+   "id": "20261117T191821_20261117T191820_T10TDS",
+   "t": "2026-11-17",
+   "clear": 0.8320609730109184
+  },
+  {
+   "id": "20261115T191651_20261115T192056_T10TDS",
+   "t": "2026-11-15",
+   "clear": 0.7598184849510485
+  },
+  {
+   "id": "20261028T191821_20261028T192110_T10TDS",
+   "t": "2026-10-28",
+   "clear": 0
+  }
+ ],
+ "scene": {
+  "date": "2026-11-20",
+  "clear_frac": 0.93,
+  "id": "20261120T191709_20261120T192059_T10TDS"
+ },
+ "water": {
+  "water_px": 52697,
+  "turbidity_spm": 2.2,
+  "turbidity_class": "clear",
+  "turbidity_p90": 23.6,
+  "ndti": -0.517,
+  "algae_ndci": -0.192,
+  "algae_class": "none"
+ },
+ "cudem": {
+  "res": "1/9 arc-second",
+  "year": 2024,
+  "coverage": 1.0
+ },
+ "osm": {
+  "structures": 0,
+  "kinds": [],
+  "beach_surface": null
+ },
+ "persist_dates": [
+  "2026-11-15",
+  "2026-11-17",
+  "2026-11-20"
+ ],
+ "bed": {
+  "calibration": "cudem",
+  "m1": -4.771,
+  "m0": 9.913,
+  "cal_points": 38084,
+  "cal_rmse_m": 2.57,
+  "water_px": 49960,
+  "rip_channels": 0,
+  "sandbars": 0,
+  "band_segments": 76,
+  "band_rip": 0,
+  "band_bar": 0,
+  "composite_scenes_median": 5,
+  "persist_dates": 3,
+  "persist_min": 3,
+  "validation": {
+   "cudem_corr": -0.004,
+   "cudem_px": 40797,
+   "cudem_deeper_at_channels": null,
+   "cudem_deeper_baseline": 0.499,
+   "dates_used": 3,
+   "chan_px_composite": 0,
+   "chan_px_persistent": 0,
+   "bar_px_composite": 327,
+   "bar_px_persistent": 0,
+   "structure_px_masked": 0
+  },
+  "osm_ok": true
+ },
+ "sources": [
+  "Copernicus Sentinel-2 L2A via Google Earth Engine",
+  "NOAA NCEI CUDEM"
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "id": "newport-beach-ca",
+ "generated_utc": "2026-12-24T09:38Z",
+ "ok": true,
+ "grid": {
+  "crs": "EPSG:3857",
+  "rect_3857": [
+   -13126128.71824785,
+   3973523.0268346868,
+   -13123007.21080606,
+   3976644.5342764775
+  ],
+  "scale_m": 10
+ },
+ "bbox": [
+  -117.91402,
+  33.58732,
+  -117.88598,
+  33.61068
+ ],
+ "scenes": [
+  {
+   "id": "20261223T183801_20261223T184009_T11SMT",
+   "t": "2026-12-23",
+   "clear": 0.9989313933582954
+  },
+  {
+   "id": "20261218T183809_20261218T184205_T11SMT",
+   "t": "2026-12-18",
+   "clear": 0.9994656966791478
+  },
+  {
+   "id": "20261215T183811_20261215T183810_T11SMT",
+   "t": "2026-12-15",
+   "clear": 0.9994656966791478
+  },
+  {
+   "id": "20261213T183801_20261213T184005_T11SMT",
+   "t": "2026-12-13",
+   "clear": 0.9591121764583862
+  },
+  {
+   "id": "20261208T183749_20261208T184225_T11SMT",
+   "t": "2026-12-08",
+   "clear": 0.9978627867165909
+  },
+  {
+   "id": "20261125T183821_20261125T183815_T11SMT",
+   "t": "2026-11-25",
+   "clear": 0.7761457663271563
+  },
+  {
+   "id": "20261123T183701_20261123T183957_T11SMT",
+   "t": "2026-11-23",
+   "clear": 0.9973284833957385
+  },
+  {
+   "id": "20261118T183649_20261118T184455_T11SMT",
+   "t": "2026-11-18",
+   "clear": 0.6819260901359232
+  },
+  {
+   "id": "20261108T183559_20261108T183842_T11SMT",
+   "t": "2026-11-08",
+   "clear": 1
+  },
+  {
+   "id": "20261105T183821_20261105T184218_T11SMT",
+   "t": "2026-11-05",
+   "clear": 0.9915559122233931
+  }
+ ],
+ "scene": {
+  "date": "2026-12-23",
+  "clear_frac": 1.0,
+  "id": "20261223T183801_20261223T184009_T11SMT"
+ },
+ "water": {
+  "water_px": 68879,
+  "turbidity_spm": 0.0,
+  "turbidity_class": "clear",
+  "turbidity_p90": 2.9,
+  "ndti": -1.0,
+  "algae_ndci": 0.0,
+  "algae_class": "some"
+ },
+ "cudem": null,
+ "osm": {
+  "structures": 121,
+  "kinds": [
+   "pier"
+  ],
+  "beach_surface": "sand"
+ },
+ "persist_dates": [
+  "2026-11-18",
+  "2026-11-23",
+  "2026-11-25",
+  "2026-12-08",
+  "2026-12-13",
+  "2026-12-15",
+  "2026-12-18",
+  "2026-12-23"
+ ],
+ "bed": {
+  "calibration": "approximate",
+  "m1": 60.0,
+  "m0": -52.0,
+  "cal_points": 0,
+  "cal_rmse_m": null,
+  "water_px": 68474,
+  "rip_channels": 0,
+  "sandbars": 2,
+  "band_segments": 30,
+  "band_rip": 0,
+  "band_bar": 2,
+  "composite_scenes_median": 12,
+  "persist_dates": 8,
+  "persist_min": 3,
+  "validation": {
+   "split_half_iou": 0.074,
+   "split_half_iou_shifted": 0.0,
+   "dates_used": 8,
+   "chan_px_composite": 85,
+   "chan_px_persistent": 13,
+   "bar_px_composite": 191,
+   "bar_px_persistent": 102,
+   "structure_px_masked": 2148
+  },
+  "osm_ok": true
+ },
+ "sources": [
+  "Copernicus Sentinel-2 L2A via Google Earth Engine"
+ ]
+}

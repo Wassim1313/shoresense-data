@@ -1,0 +1,116 @@
+{
+ "id": "siesta-key-fl",
+ "generated_utc": "2026-12-24T09:27Z",
+ "ok": true,
+ "grid": {
+  "crs": "EPSG:3857",
+  "rect_3857": [
+   -9190953.271881506,
+   3155432.1894076974,
+   -9188028.241476912,
+   3158357.2198122903
+  ],
+  "scale_m": 10
+ },
+ "bbox": [
+  -82.56374,
+  27.25552,
+  -82.53746,
+  27.27888
+ ],
+ "scenes": [
+  {
+   "id": "20261223T160659_20261223T161058_T17RLL",
+   "t": "2026-12-23",
+   "clear": 0.30495066117175806
+  },
+  {
+   "id": "20261208T160641_20261208T160643_T17RLL",
+   "t": "2026-12-08",
+   "clear": 0.9510932142070657
+  },
+  {
+   "id": "20261203T160639_20261203T161411_T17RLL",
+   "t": "2026-12-03",
+   "clear": 0.8557083084279737
+  },
+  {
+   "id": "20261113T160519_20261113T160933_T17RLL",
+   "t": "2026-11-13",
+   "clear": 0.9358647665188075
+  },
+  {
+   "id": "20261110T160651_20261110T160653_T17RLL",
+   "t": "2026-11-10",
+   "clear": 0.08693910508488804
+  },
+  {
+   "id": "20261108T160451_20261108T161505_T17RLL",
+   "t": "2026-11-08",
+   "clear": 0.993047472237078
+  },
+  {
+   "id": "20261029T160401_20261029T160420_T17RLL",
+   "t": "2026-10-29",
+   "clear": 0.1256593366260842
+  }
+ ],
+ "scene": {
+  "date": "2026-12-08",
+  "clear_frac": 0.95,
+  "id": "20261208T160641_20261208T160643_T17RLL"
+ },
+ "water": {
+  "water_px": 28218,
+  "turbidity_spm": 1.7,
+  "turbidity_class": "clear",
+  "turbidity_p90": 19.9,
+  "ndti": -0.634,
+  "algae_ndci": -0.244,
+  "algae_class": "none"
+ },
+ "cudem": null,
+ "osm": {
+  "structures": 14,
+  "kinds": [
+   "pier"
+  ],
+  "beach_surface": "sand"
+ },
+ "persist_dates": [
+  "2026-11-08",
+  "2026-11-13",
+  "2026-12-03",
+  "2026-12-08"
+ ],
+ "bed": {
+  "calibration": "approximate",
+  "m1": 55.0,
+  "m0": -48.0,
+  "cal_points": 0,
+  "cal_rmse_m": null,
+  "water_px": 28924,
+  "rip_channels": 0,
+  "sandbars": 0,
+  "band_segments": 46,
+  "band_rip": 0,
+  "band_bar": 0,
+  "composite_scenes_median": 7,
+  "persist_dates": 4,
+  "persist_min": 3,
+  "validation": {
+   "split_half_iou": 0.0,
+   "split_half_iou_shifted": 0.0,
+   "dates_used": 4,
+   "chan_px_composite": 1428,
+   "chan_px_persistent": 3,
+   "bar_px_composite": 2057,
+   "bar_px_persistent": 8,
+   "structure_px_masked": 412
+  },
+  "osm_ok": true
+ },
+ "sources": [
+  "Copernicus Sentinel-2 L2A via Google Earth Engine"
+ ]
+}
