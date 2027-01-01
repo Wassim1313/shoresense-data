@@ -1,0 +1,132 @@
+{
+ "id": "south-padre-island-tx",
+ "generated_utc": "2026-12-31T10:05Z",
+ "ok": true,
+ "grid": {
+  "crs": "EPSG:3857",
+  "rect_3857": [
+   -10817806.088522337,
+   3011511.483112447,
+   -10814910.557334516,
+   3014407.014300267
+  ],
+  "scale_m": 10
+ },
+ "bbox": [
+  -97.17801,
+  26.10032,
+  -97.15199,
+  26.12368
+ ],
+ "scenes": [
+  {
+   "id": "20261226T170731_20261226T170726_T14RPP",
+   "t": "2026-12-26",
+   "clear": 1
+  },
+  {
+   "id": "20261226T170731_20261226T170726_T14RPQ",
+   "t": "2026-12-26",
+   "clear": 0.1833271468626205
+  },
+  {
+   "id": "20261221T170729_20261221T171258_T14RPP",
+   "t": "2026-12-21",
+   "clear": 1
+  },
+  {
+   "id": "20261221T170729_20261221T171258_T14RPQ",
+   "t": "2026-12-21",
+   "clear": 0.1833271468626205
+  },
+  {
+   "id": "20261216T170721_20261216T170721_T14RPP",
+   "t": "2026-12-16",
+   "clear": 1
+  },
+  {
+   "id": "20261216T170721_20261216T170721_T14RPQ",
+   "t": "2026-12-16",
+   "clear": 0.1833271468626205
+  },
+  {
+   "id": "20261211T170719_20261211T171142_T14RPP",
+   "t": "2026-12-11",
+   "clear": 1
+  },
+  {
+   "id": "20261211T170719_20261211T171142_T14RPQ",
+   "t": "2026-12-11",
+   "clear": 0.1833271468626205
+  },
+  {
+   "id": "20261206T170711_20261206T170706_T14RPP",
+   "t": "2026-12-06",
+   "clear": 0
+  },
+  {
+   "id": "20261201T170659_20261201T171534_T14RPP",
+   "t": "2026-12-01",
+   "clear": 1
+  }
+ ],
+ "scene": {
+  "date": "2026-12-26",
+  "clear_frac": 1,
+  "id": "20261226T170731_20261226T170726_T14RPP"
+ },
+ "water": {
+  "water_px": 55438,
+  "turbidity_spm": 9.9,
+  "turbidity_class": "slightly murky",
+  "turbidity_p90": 29.3,
+  "ndti": -0.3,
+  "algae_ndci": -0.157,
+  "algae_class": "none"
+ },
+ "cudem": null,
+ "osm": {
+  "structures": 2,
+  "kinds": [
+   "pier"
+  ],
+  "beach_surface": null
+ },
+ "persist_dates": [
+  "2026-12-01",
+  "2026-12-11",
+  "2026-12-16",
+  "2026-12-21",
+  "2026-12-26"
+ ],
+ "bed": {
+  "calibration": "approximate",
+  "m1": 55.0,
+  "m0": -48.0,
+  "cal_points": 0,
+  "cal_rmse_m": null,
+  "water_px": 57267,
+  "rip_channels": 0,
+  "sandbars": 0,
+  "band_segments": 58,
+  "band_rip": 0,
+  "band_bar": 0,
+  "composite_scenes_median": 6,
+  "persist_dates": 5,
+  "persist_min": 3,
+  "validation": {
+   "split_half_iou": 0.0,
+   "split_half_iou_shifted": 0.0,
+   "dates_used": 5,
+   "chan_px_composite": 374,
+   "chan_px_persistent": 16,
+   "bar_px_composite": 1324,
+   "bar_px_persistent": 17,
+   "structure_px_masked": 97
+  },
+  "osm_ok": true
+ },
+ "sources": [
+  "Copernicus Sentinel-2 L2A via Google Earth Engine"
+ ]
+}

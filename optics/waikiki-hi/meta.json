@@ -1,0 +1,146 @@
+{
+ "id": "waikiki-hi",
+ "generated_utc": "2026-12-31T10:08Z",
+ "ok": true,
+ "grid": {
+  "crs": "EPSG:3857",
+  "rect_3857": [
+   -17570616.35776894,
+   2423424.146981226,
+   -17567826.18909103,
+   2426214.315659139
+  ],
+  "scale_m": 10
+ },
+ "bbox": [
+  -157.83953,
+  21.26432,
+  -157.81447,
+  21.28768
+ ],
+ "scenes": [
+  {
+   "id": "20261230T210929_20261230T210923_T04QFJ",
+   "t": "2026-12-30",
+   "clear": 0.8426926178555822
+  },
+  {
+   "id": "20261228T211921_20261228T211916_T04QFJ",
+   "t": "2026-12-28",
+   "clear": 0.019242884983703534
+  },
+  {
+   "id": "20261225T210921_20261225T210923_T04QFJ",
+   "t": "2026-12-25",
+   "clear": 0.22222455562649143
+  },
+  {
+   "id": "20261223T211919_20261223T211916_T04QFJ",
+   "t": "2026-12-23",
+   "clear": 0.9999810994254225
+  },
+  {
+   "id": "20261220T210929_20261220T210923_T04QFJ",
+   "t": "2026-12-20",
+   "clear": 0.3448577836766241
+  },
+  {
+   "id": "20261218T211921_20261218T211915_T04QFJ",
+   "t": "2026-12-18",
+   "clear": 0.09489978495346277
+  },
+  {
+   "id": "20261215T210921_20261215T210921_T04QFJ",
+   "t": "2026-12-15",
+   "clear": 0.824075551896777
+  },
+  {
+   "id": "20261213T211919_20261213T211916_T04QFJ",
+   "t": "2026-12-13",
+   "clear": 0.3654678102214312
+  },
+  {
+   "id": "20261210T210929_20261210T210924_T04QFJ",
+   "t": "2026-12-10",
+   "clear": 0.2245829273209909
+  },
+  {
+   "id": "20261208T211911_20261208T211913_T04QFJ",
+   "t": "2026-12-08",
+   "clear": 0.6196364369476833
+  }
+ ],
+ "scene": {
+  "date": "2026-12-30",
+  "clear_frac": 0.84,
+  "id": "20261230T210929_20261230T210923_T04QFJ"
+ },
+ "water": {
+  "water_px": 30138,
+  "turbidity_spm": 3.7,
+  "turbidity_class": "clear",
+  "turbidity_p90": 16.9,
+  "ndti": -0.566,
+  "algae_ndci": -0.216,
+  "algae_class": "none"
+ },
+ "cudem": {
+  "res": "1/9 arc-second",
+  "year": 2021,
+  "coverage": 1.0
+ },
+ "osm": {
+  "structures": 12,
+  "kinds": [
+   "breakwater",
+   "groyne",
+   "pier"
+  ],
+  "beach_surface": "sand"
+ },
+ "persist_dates": [
+  "2026-11-23",
+  "2026-11-25",
+  "2026-11-30",
+  "2026-12-05",
+  "2026-12-08",
+  "2026-12-15",
+  "2026-12-23",
+  "2026-12-30"
+ ],
+ "bed": {
+  "calibration": "cudem",
+  "m1": 52.419,
+  "m0": -49.582,
+  "cal_points": 24300,
+  "cal_rmse_m": 0.56,
+  "water_px": 30045,
+  "rip_channels": 7,
+  "sandbars": 9,
+  "band_segments": 34,
+  "band_rip": 9,
+  "band_bar": 10,
+  "composite_scenes_median": 23,
+  "persist_dates": 8,
+  "persist_min": 3,
+  "validation": {
+   "split_half_iou": 0.693,
+   "split_half_iou_shifted": 0.243,
+   "cudem_corr": 0.811,
+   "cudem_px": 6727,
+   "cudem_deeper_at_channels": 0.986,
+   "cudem_deeper_baseline": 0.516,
+   "dates_used": 8,
+   "chan_px_composite": 1640,
+   "chan_px_persistent": 1532,
+   "bar_px_composite": 1635,
+   "bar_px_persistent": 1432,
+   "structure_px_masked": 651
+  },
+  "osm_ok": true
+ },
+ "sources": [
+  "Copernicus Sentinel-2 L2A via Google Earth Engine",
+  "NOAA NCEI CUDEM"
+ ]
+}

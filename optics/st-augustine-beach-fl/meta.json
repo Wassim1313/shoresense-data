@@ -1,0 +1,117 @@
+{
+ "id": "st-augustine-beach-fl",
+ "generated_utc": "2026-12-31T10:13Z",
+ "ok": true,
+ "grid": {
+  "crs": "EPSG:3857",
+  "rect_3857": [
+   -9047766.055256246,
+   3483682.7830513446,
+   -9044768.14439292,
+   3486680.6939146696
+  ],
+  "scale_m": 10
+ },
+ "bbox": [
+  -81.27747,
+  29.84532,
+  -81.25053,
+  29.86868
+ ],
+ "scenes": [
+  {
+   "id": "20261228T160701_20261228T160658_T17RMP",
+   "t": "2026-12-28",
+   "clear": 0.9891703943243134
+  },
+  {
+   "id": "20261218T160701_20261218T160658_T17RMP",
+   "t": "2026-12-18",
+   "clear": 0
+  },
+  {
+   "id": "20261208T160641_20261208T160643_T17RMP",
+   "t": "2026-12-08",
+   "clear": 0.9951870749369287
+  },
+  {
+   "id": "20261113T160519_20261113T160933_T17RMP",
+   "t": "2026-11-13",
+   "clear": 0.9960552888698748
+  },
+  {
+   "id": "20261110T160651_20261110T160653_T17RMP",
+   "t": "2026-11-10",
+   "clear": 0.9994652305485476
+  },
+  {
+   "id": "20261108T160451_20261108T160452_T17RMP",
+   "t": "2026-11-08",
+   "clear": 0.9925132276796669
+  },
+  {
+   "id": "20261103T160429_20261103T161126_T17RMP",
+   "t": "2026-11-03",
+   "clear": 0.34870533364370915
+  }
+ ],
+ "scene": {
+  "date": "2026-12-28",
+  "clear_frac": 0.99,
+  "id": "20261228T160701_20261228T160658_T17RMP"
+ },
+ "water": {
+  "water_px": 47688,
+  "turbidity_spm": 4.7,
+  "turbidity_class": "clear",
+  "turbidity_p90": 8.5,
+  "ndti": -0.108,
+  "algae_ndci": -0.192,
+  "algae_class": "none"
+ },
+ "cudem": null,
+ "osm": {
+  "structures": 2,
+  "kinds": [
+   "pier"
+  ],
+  "beach_surface": "sand"
+ },
+ "persist_dates": [
+  "2026-11-08",
+  "2026-11-10",
+  "2026-11-13",
+  "2026-12-08",
+  "2026-12-28"
+ ],
+ "bed": {
+  "calibration": "approximate",
+  "m1": 60.0,
+  "m0": -52.0,
+  "cal_points": 0,
+  "cal_rmse_m": null,
+  "water_px": 47456,
+  "rip_channels": 0,
+  "sandbars": 0,
+  "band_segments": 62,
+  "band_rip": 0,
+  "band_bar": 0,
+  "composite_scenes_median": 7,
+  "persist_dates": 5,
+  "persist_min": 3,
+  "validation": {
+   "split_half_iou": 0.0,
+   "split_half_iou_shifted": 0.0,
+   "dates_used": 5,
+   "chan_px_composite": 510,
+   "chan_px_persistent": 1,
+   "bar_px_composite": 501,
+   "bar_px_persistent": 20,
+   "structure_px_masked": 138
+  },
+  "osm_ok": true
+ },
+ "sources": [
+  "Copernicus Sentinel-2 L2A via Google Earth Engine"
+ ]
+}

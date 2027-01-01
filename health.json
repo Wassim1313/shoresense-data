@@ -1,0 +1,14 @@
+{
+ "last_run_utc": "2027-01-01T19:55Z",
+ "runner": "pc",
+ "generated_utc": "2027-01-01T19:51Z",
+ "latest_satellite": "2026-12-30",
+ "steps": {
+  "net": 1,
+  "optics": null,
+  "forecast": 1,
+  "scene": 1,
+  "verdict": 1,
+  "share": 1
+ }
+}
